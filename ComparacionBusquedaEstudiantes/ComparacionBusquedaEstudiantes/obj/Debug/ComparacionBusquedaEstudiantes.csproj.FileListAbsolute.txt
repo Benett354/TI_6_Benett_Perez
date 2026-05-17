@@ -1,0 +1,7 @@
+C:\Users\Asuss\Desktop\Progra III\ComparacionBusquedaEstudiantes\ComparacionBusquedaEstudiantes\bin\Debug\ComparacionBusquedaEstudiantes.exe.config
+C:\Users\Asuss\Desktop\Progra III\ComparacionBusquedaEstudiantes\ComparacionBusquedaEstudiantes\bin\Debug\ComparacionBusquedaEstudiantes.exe
+C:\Users\Asuss\Desktop\Progra III\ComparacionBusquedaEstudiantes\ComparacionBusquedaEstudiantes\bin\Debug\ComparacionBusquedaEstudiantes.pdb
+C:\Users\Asuss\Desktop\Progra III\ComparacionBusquedaEstudiantes\ComparacionBusquedaEstudiantes\obj\Debug\ComparacionBusquedaEstudiantes.csproj.AssemblyReference.cache
+C:\Users\Asuss\Desktop\Progra III\ComparacionBusquedaEstudiantes\ComparacionBusquedaEstudiantes\obj\Debug\ComparacionBusquedaEstudiantes.csproj.CoreCompileInputs.cache
+C:\Users\Asuss\Desktop\Progra III\ComparacionBusquedaEstudiantes\ComparacionBusquedaEstudiantes\obj\Debug\ComparacionBusquedaEstudiantes.exe
+C:\Users\Asuss\Desktop\Progra III\ComparacionBusquedaEstudiantes\ComparacionBusquedaEstudiantes\obj\Debug\ComparacionBusquedaEstudiantes.pdb
